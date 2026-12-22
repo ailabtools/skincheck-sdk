@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skincheck-sdk"
+version = "0.1.0"
+description = "Server-side Python client for the SkinCheck Developer API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ailabtools/skincheck-sdk"
+Documentation = "https://www.skincheck.pro/developer-api-docs"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+skincheck = ["py.typed"]

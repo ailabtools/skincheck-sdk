@@ -1,0 +1,30 @@
+{
+  "name": "@ailabtools/skincheck",
+  "version": "0.1.0",
+  "description": "Server-side Node.js client for the SkinCheck Developer API",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": ["src", "README.md"],
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "test": "node --test tests/client.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ailabtools/skincheck-sdk.git",
+    "directory": "packages/node"
+  },
+  "homepage": "https://www.skincheck.pro/developer-api-docs",
+  "bugs": {
+    "url": "https://github.com/ailabtools/skincheck-sdk/issues"
+  }
+}
