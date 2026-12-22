@@ -1,4 +1,5 @@
 # SkinCheck SDK
+[![CI](https://github.com/ailabtools/skincheck-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/ailabtools/skincheck-sdk/actions/workflows/ci.yml)
 
 Server-side clients for the [SkinCheck Developer API](https://www.skincheck.pro/developer-api-docs). Both clients use only their language runtime. They accept image bytes, preserve the full response envelope and expose a helper for polling asynchronous tasks.
 
